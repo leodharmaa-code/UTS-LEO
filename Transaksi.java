@@ -35,7 +35,7 @@ public class Transaksi {
         System.out.println("------------------------------------");
         
         for (ItemTransaksi item : daftarItem) {
-            System.out.printf("%-15s  Rp%,.2f\n", 
+            System.out.printf("%-15s %dx @ Rp%,.2f\n", 
                 item.getBarang().getNamaBarang(), 
                 item.getKuantitas(), 
                 item.getBarang().getHarga());
